@@ -4,18 +4,7 @@ title: "Oleflix Sprint Backlog"
 categories: [sprint, backlog]
 ---
 
-
-<style>
-tr:nth-child(3) {
-  background-color: #b2b2b2!important;
-  color: #f4f4f4!important;
-}
-</style>
-
-
-![Sprint Backlog](/images/home/backlog.jpg){width="30%"}
-
-## ``Sprint#1: user-stories & communication``
+## ``Sprint#1``
 
 ::: {.column-page-right}
 | Sprint | Day | Date | Tasks |  Details Tasks |
