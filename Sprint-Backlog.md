@@ -15,7 +15,49 @@ categories: [sprint, backlog]
 |  | 4 | 23/11/2023 |  -Creación de una segunda Api, con los cursos de formación </br> -Creación de dos galerías independientes, una con películas y otra con cursos </br> - Links a las galerías en el navbar </br> -Formulario independiente para añadir item a cada galería </br> -Colocación del Logo en Navbar| Creación de una ApiFake de Cursos </br> - Creación de el archivo js courses_services en api_service con las llamadas básicas http del CRUD de cursos </br> - Creación de un nuevo componente en la carpeta pages llamado CoursesList.jsx </br> - Creación de el nuevo componente CourseCard.jsx |
 |  | 5 | 24/11/2023 | - Marketing > marca/brand, precio </br> - Product Owner > Mock upp (1r diseño) </br> Documentación > crear sprint backlog y wiki </br> - DevOps > crear bloque de cursos |  |
 
+## ``Sprint#2``
 
+
+| Sprint | Day | Date | Tasks |  Details Tasks |
+| -- | -- | -- | -- | -- |
+| #2 | 1 | 27/11/2023 | - |
+|  | 2 | 28/11/2023 | - |
+|  | 3 | 29/11/2023 | - |
+|  | 4 | 30/11/2023 | - |
+|  | 5 | 01/12/2023 | - |
+
+## ``Sprint#3``
+
+
+| Sprint | Day | Date | Tasks |  Details Tasks |
+| -- | -- | -- | -- | -- |
+| #3 | 1 | 04/12/2023 | - |
+|  | 2 | 05/12/2023 | - |
+|  | 3 | 06/12/2023 | - |
+|  | 4 | 07/12/2023 | - |
+|  | 5 | 08/12/2023 | - |
+
+## ``Sprint#4``
+
+
+| Sprint | Day | Date | Tasks |  Details Tasks |
+| -- | -- | -- | -- | -- |
+| #4 | 1 | 11/12/2023 | - |
+|  | 2 | 12/12/2023 | - |
+|  | 3 | 13/12/2023 | - |
+|  | 4 | 14/12/2023 | - |
+|  | 5 | 15/12/2023 | - |
+
+## ``Sprint#5``
+
+
+| Sprint | Day | Date | Tasks |  Details Tasks |
+| -- | -- | -- | -- | -- |
+| #5 | 1 | 18/12/2023 | - |
+|  | 2 | 19/12/2023 | - |
+|  | 3 | 20/12/2023 | - |
+|  | 4 | 21/12/2023 | - |
+|  | 5 | 22/12/2023 | - |
 
 
 
