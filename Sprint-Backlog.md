@@ -6,6 +6,15 @@ categories: [sprint, backlog]
 
 ## ``Sprint#1``
 
+**Sprint-Goal**:
+
+- Definicion objeto proyecto: product-goal
+- Definir roles
+- Crear user-stories
+- Definir Nombre
+- Mock up
+- Documntar
+- API REST fake cursos
 
 | Sprint | Day | Date | Tasks |  Details Tasks |
 | -- | -- | -- | -- | -- |
