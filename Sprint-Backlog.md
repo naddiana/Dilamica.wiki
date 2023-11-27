@@ -20,7 +20,7 @@ categories: [sprint, backlog]
 
 | Sprint | Day | Date | Tasks |  Details Tasks |
 | -- | -- | -- | -- | -- |
-| #2 | 1 | 27/11/2023 | - Marketing > definición e-mail (contenido), estrategia de ventas + logo definitivo </br> - DevOps > Edit boton </br> - Product Owner > Diseño edit </br> - Actualizar backlog | - Quien es el nuestro cliente?
+| #2 | 1 | 27/11/2023 | - Marketing > definición e-mail (contenido), estrategia de ventas + logo definitivo </br> - DevOps > Edit boton </br> - Product Owner > Diseño edit </br> - Actualizar backlog | - 
 |  | 2 | 28/11/2023 | - |
 |  | 3 | 29/11/2023 | - |
 |  | 4 | 30/11/2023 | - |
