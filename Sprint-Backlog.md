@@ -42,7 +42,7 @@ categories: [sprint, backlog]
 
 | Sprint | Day | Date | Tasks |  Details Tasks |
 | -- | -- | -- | -- | -- |
-| #4 | 1 | 11/12/2023 | - Marketing > e-mail Black Friday, captación lead </br> - PO > Customer Research (Cómo podmos mejorar?) </br>  - DevOps > actualizar imagen corporativa/último retoque </br>  - Actualizar backlog + manual de usuario|
+| #4 | 1 | 11/12/2023 | <p> - Marketing > e-mail Black Friday, captación lead </p> <p> - PO > Customer Research (Cómo podmos mejorar?) </p> <p>  - DevOps > actualizar imagen corporativa/último retoque </p> <p>  - Actualizar backlog + manual de usuario|
 |  | 2 | 12/12/2023 | - |
 |  | 3 | 13/12/2023 | - |
 |  | 4 | 14/12/2023 | - |
@@ -53,7 +53,7 @@ categories: [sprint, backlog]
 
 | Sprint | Day | Date | Tasks |  Details Tasks |
 | -- | -- | -- | -- | -- |
-| #5 | 1 | 18/12/2023 | - Marketing > redes sociales, equipo comercial </br>  - PO > diseño responsive (mobile + tablet) </br>  - DevOps > desarrollo modelo responsive </br>  - Backlog Product|
+| #5 | 1 | 18/12/2023 | <p> - Marketing > redes sociales, equipo comercial </p> <p>  - PO > diseño responsive (mobile + tablet) </p> <p>  - DevOps > desarrollo modelo responsive </p> <p>  - Backlog Product|
 |  | 2 | 19/12/2023 | - |
 |  | 3 | 20/12/2023 | - |
 |  | 4 | 21/12/2023 | - |
