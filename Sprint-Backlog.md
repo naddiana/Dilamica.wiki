@@ -9,18 +9,18 @@ categories: [sprint, backlog]
 
 | Sprint | Day | Date | Tasks |  Details Tasks |
 | -- | -- | -- | -- | -- |
-| #1 | 1 | 20/11/2023 | - Definir objetivos, que queremos hacer <br> - Roles of the project. Definir las tareas <br> - <br>  Time management <br>    | - Objetivos: producto que oferecemos para empresas como benificio para sus tarabajadores (cursos y peliculas) versión admin  </br> - </br> Añadir versión user (login empleado) con dashboard y su contenido </br> - </br> E-mail marketing (welkom, reset password, darse de baja)  </br> - </br> Roles: Desarollo - Carmen, Product Owner - Michelle, Marketig/Ventas - Laia, Controller - Diana  </br> - </br> Lunes- planificar, Martes-Jueves ejecutar, Viernes- revisar |
-|  | 2 | 21/11/2023 | -  User Stories </br> - User stories, tasks </br> - Trello </br>  - | Quien es el nuetsro cliente? (empresas + empleados)  </br> - </br> Porque ? (benificio de formación continua + ocio) </br> - </br> Que? (App ágil, intuitiva, aporta valor)  </br> - </br> Cómo? (desarrollo + PO + Marketing + data)  </br> - </br> Cuanto? (5 sprints) |
-|  | 3 | 22/11/2023 | -  User Stories | Cómo admin pueda añadir una peli/curso a la galeria  </br> - Cómo admin pueda modificar los detalles de una peli/curso </br> - Cómo admin pueda eliminar una peli/curso </br> - Cómo admin pueda ver el dashboard con pelis/cursos que he seleccionado </br> - Cómo admin pueda ver formulario de registro/admición/login </br> - Cómo admin pueda gestionar usuarios : dar los permisos/quitar los permisos/bloquear </br> - Cómo usuario quiero elegir el contenido > favoritos </br> - Cómo usuario quiero ver la galeria con pelis/cursos </br> - Cómo usuario quiero poder registrarme/loguiarme fácilmente </br> -Cómo usuario quiero poder reanudar curso/peli </br> - Cómo usuario quiero ver cursos/pelis vistos recientemente 
-|  | 4 | 23/11/2023 |  -Creación de una segunda Api, con los cursos de formación </br> -Creación de dos galerías independientes, una con películas y otra con cursos </br> - Links a las galerías en el navbar </br> -Formulario independiente para añadir item a cada galería </br> -Colocación del Logo en Navbar| Creación de una ApiFake de Cursos </br> - Creación de el archivo js courses_services en api_service con las llamadas básicas http del CRUD de cursos </br> - Creación de un nuevo componente en la carpeta pages llamado CoursesList.jsx </br> - Creación de el nuevo componente CourseCard.jsx |
-|  | 5 | 24/11/2023 | - Marketing > marca/brand, precio </br> - Product Owner > Mock upp (1r diseño) </br> Documentación > crear sprint backlog y wiki </br> - DevOps > crear bloque de cursos |  |
+| #1 | 1 | 20/11/2023 | <p>- Definir objetivos, que queremos hacer </p> <p>- Roles of the project. Definir las tareas </p> <p> -  Time management </p>    | <p>- Objetivos: producto que oferecemos para empresas como benificio para sus tarabajadores (cursos y peliculas) versión admin  </p> <p>-  Añadir versión user (login empleado) con dashboard y su contenido </p> <p> - E-mail marketing (welkom, reset password, darse de baja)  </p> <p> -  Roles: Desarollo > Carmen, Product Owner > Michelle, Marketig/Ventas > Laia, Controller > Diana  </p> <p> -  Lunes > planificar, Martes-Jueves > ejecutar, Viernes > revisar |
+|  | 2 | 21/11/2023 | <p> -  User Stories </p> <p> - User stories, tasks </p> <p> - Trello </p>  | <p> - Quien es el nuetsro cliente? (empresas + empleados)  </p> <p> -  Porque ? (benificio de formación continua + ocio) </p> <p> - Que? (App ágil, intuitiva, aporta valor) </p> <p> -  Cómo? (desarrollo + PO + Marketing + data)  </p> <p> -  Cuanto? (5 sprints) |
+|  | 3 | 22/11/2023 | <p> -  User Stories | <p> -Cómo admin pueda añadir una peli/curso a la galeria  </p> <p> - Cómo admin pueda modificar los detalles de una peli/curso </p> <p> - Cómo admin pueda eliminar una peli/curso </p> <p> - Cómo admin pueda ver el dashboard con pelis/cursos que he seleccionado </p> <p> - Cómo admin pueda ver formulario de registro/admición/login </p> <p> - Cómo admin pueda gestionar usuarios : dar los permisos/quitar los permisos/bloquear </p> <p> - Cómo usuario quiero elegir el contenido > favoritos </p> <p> - Cómo usuario quiero ver la galeria con pelis/cursos </p> <p> - Cómo usuario quiero poder registrarme/loguiarme fácilmente </p> <p> -Cómo usuario quiero poder reanudar curso/peli </p> <p> - Cómo usuario quiero ver cursos/pelis vistos recientemente |
+|  | 4 | 23/11/2023 |  </p> - Creación de una segunda Api, con los cursos de formación </p> <p> - Creación de dos galerías independientes, una con películas y otra con cursos </p> <p> - Links a las galerías en el navbar </p> <p> -Formulario independiente para añadir item a cada galería </p> <p> -Colocación del Logo en Navbar| - Creación de una ApiFake de Cursos </p> <p> - Creación de el archivo js courses_services en api_service con las llamadas básicas http del CRUD de cursos </p> <p> - Creación de un nuevo componente en la carpeta pages llamado CoursesList.jsx </p> <p> - Creación de el nuevo componente CourseCard.jsx |
+|  | 5 | 24/11/2023 | <p> - Marketing > marca/brand, precio </p> <p> - Product Owner > Mock upp (1r diseño) </p> <p> - Documentación > crear sprint backlog y wiki </p> <p> - DevOps > crear bloque de cursos |  |
 
 ## ``Sprint#2``
 
 
 | Sprint | Day | Date | Tasks |  Details Tasks |
 | -- | -- | -- | -- | -- |
-| #2 | 1 | 27/11/2023 | - Marketing > definición e-mail (contenido), estrategia de ventas + logo definitivo </br> - DevOps > Edit boton </br> - Product Owner > Diseño edit </br> - Actualizar backlog | - 
+| #2 | 1 | 27/11/2023 | <p> - Marketing > definición e-mail (contenido), estrategia de ventas + logo definitivo </p> <p> - DevOps > Edit boton </p> <p> - Product Owner > Diseño edit </p> <p> - Actualizar backlog | - 
 |  | 2 | 28/11/2023 | - |
 |  | 3 | 29/11/2023 | - |
 |  | 4 | 30/11/2023 | - |
@@ -31,7 +31,7 @@ categories: [sprint, backlog]
 
 | Sprint | Day | Date | Tasks |  Details Tasks |
 | -- | -- | -- | -- | -- |
-| #3 | 1 | 04/12/2023 | - Marketing > presentar los e-mails maquetados, campaña Black Friday </br> - PO > login/user + Search (admin/user) </br>  - DevOps > Search </br>  - Actualizar backlog + Diagramma UML|
+| #3 | 1 | 04/12/2023 | <p> - Marketing > presentar los e-mails maquetados, campaña Black Friday </p> <p> - PO > login/user + Search (admin/user) </p> <p> - DevOps > Search </p> <p>  - Actualizar backlog + Diagramma UML|
 |  | 2 | 05/12/2023 | - |
 |  | 3 | 06/12/2023 | - |
 |  | 4 | 07/12/2023 | - |
