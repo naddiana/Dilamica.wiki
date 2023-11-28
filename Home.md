@@ -1,9 +1,9 @@
-Welcome to the Oleflix wiki!
+Welcome to the Dilámica wiki!
 
-Welcome to the Oleflix_demo_springBoot wiki!
+Welcome to the  Dilámica_demo_springBoot wiki!
 
 Resumen del proyecto
-Oleflix Demo es un proyecto fullstack que combina Spring Boot y React para crear una aplicación que gestiona una base de datos de cursos y películas. La aplicación permite realizar operaciones CRUD (Crear, Leer, Actualizar, Eliminar) en una variedad de cursos y películas, proporcionando a los usuarios una experiencia interactiva y atractiva.
+Dilámica Demo es un proyecto fullstack que combina Spring Boot y React para crear una aplicación que gestiona una base de datos de cursos y películas. La aplicación permite realizar operaciones CRUD (Crear, Leer, Actualizar, Eliminar) en una variedad de cursos y películas, proporcionando a los usuarios una experiencia interactiva y atractiva.
 
 Características principales
 -Gestión de Cursos y Películas: Los usuarios pueden agregar nuevos cursos y películas, ver detalles de cursos y películas existentes, actualizar la información y eliminar cursos o películas de la base de datos.
