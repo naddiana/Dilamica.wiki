@@ -13,7 +13,7 @@ categories: [sprint, backlog]
 - Crear user-stories
 - Definir Nombre
 - Mock up
-- Documntar
+- Documnetar
 - API REST fake cursos
 
 | Sprint | Day | Date | Tasks |  Details Tasks |
