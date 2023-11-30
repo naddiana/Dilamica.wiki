@@ -26,6 +26,17 @@ categories: [sprint, backlog]
 
 ## ``Sprint#2``
 
+**Sprint-Goal**:
+
+- Cambio de nombre a Dilamica/Mockup
+- 
+- 
+- 
+- 
+-
+- 
+
+
 
 | Sprint | Day | Date | Tasks |  Details Tasks |
 | -- | -- | -- | -- | -- |
