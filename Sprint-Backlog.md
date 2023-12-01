@@ -44,9 +44,9 @@ categories: [sprint, backlog]
 | Sprint | Day | Date | Tasks |  Details Tasks |
 | -- | -- | -- | -- | -- |
 | #2 | 1 | 27/11/2023 | <p> - Marketing > Rebranding (propuestas + logo definitivo) </p> <p> - DevOps > Colocación del logo en Navbar </p> <p> - Product Owner > Cambio de Mockup </p> <p> - Documentación > Actualizar backlog | <p> - Meeting > review del sprint 1 + planificación sprint 2 goals </p>  
-|  | 2 | 28/11/2023 | <p> - Ejecutar </p> | <p> - Definir nombre de Marca > Decidir 3 o 4 nombres para pesentar en la reunión de rebranding </p>
-|  | 3 | 29/11/2023 | <p> - Ejecutar </p> |
-|  | 4 | 30/11/2023 | <p> - Ejecutar </p>  |
+|  | 2 | 28/11/2023 | <p> - Ejecutar </p> | <p> - Definir nombre de Marca > Decidir 3 o 4 nombres para pesentar en la reunión de rebranding </p>  
+|  | 3 | 29/11/2023 | <p> - Ejecutar </p> | <p> - Logo definitivo </p> <p> - Renderizado de la llamada http getAllCourses en su componente CoursesList </p> <p> - Logo definitivo </p> <p> - Por cada iteración en la api courses ,se renderiza cada item en un componente CourseCard </p> 
+|  | 4 | 30/11/2023 | <p> - Ejecutar </p>  | <p> - Creación de dos galerías independientes, una con películas y otra con cursos </p> <p> - Cambio de Mockup </p>
 |  | 5 | 01/12/2023 | <p> - Review + Reflexion </p>  |
 
 ## ``Sprint#3``
