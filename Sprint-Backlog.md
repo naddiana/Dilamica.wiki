@@ -22,29 +22,32 @@ categories: [sprint, backlog]
 |  | 2 | 21/11/2023 | <p> -  User Stories </p> <p> - User stories, tasks </p> <p> - Trello </p>  | <p> - Quien es el nuetsro cliente? (empresas + empleados)  </p> <p> -  Porque ? (benificio de formación continua + ocio) </p> <p> - Que? (App ágil, intuitiva, aporta valor) </p> <p> -  Cómo? (desarrollo + PO + Marketing + data)  </p> <p> -  Cuanto? (5 sprints) |
 |  | 3 | 22/11/2023 | <p> -  User Stories | <p> -Cómo admin pueda añadir una peli/curso a la galeria  </p> <p> - Cómo admin pueda modificar los detalles de una peli/curso </p> <p> - Cómo admin pueda eliminar una peli/curso </p> <p> - Cómo admin pueda ver el dashboard con pelis/cursos que he seleccionado </p> <p> - Cómo admin pueda ver formulario de registro/admición/login </p> <p> - Cómo admin pueda gestionar usuarios : dar los permisos/quitar los permisos/bloquear </p> <p> - Cómo usuario quiero elegir el contenido > favoritos </p> <p> - Cómo usuario quiero ver la galeria con pelis/cursos </p> <p> - Cómo usuario quiero poder registrarme/loguiarme fácilmente </p> <p> -Cómo usuario quiero poder reanudar curso/peli </p> <p> - Cómo usuario quiero ver cursos/pelis vistos recientemente |
 |  | 4 | 23/11/2023 |  </p> - Creación de una segunda Api, con los cursos de formación </p> <p> - Creación de dos galerías independientes, una con películas y otra con cursos </p> <p> - Links a las galerías en el navbar </p> <p> -Formulario independiente para añadir item a cada galería </p> <p> -Colocación del Logo en Navbar| - Creación de una ApiFake de Cursos </p> <p> - Creación de el archivo js courses_services en api_service con las llamadas básicas http del CRUD de cursos </p> <p> - Creación de un nuevo componente en la carpeta pages llamado CoursesList.jsx </p> <p> - Creación de el nuevo componente CourseCard.jsx |
-|  | 5 | 24/11/2023 | <p> - Marketing > marca/brand, precio </p> <p> - Product Owner > Mock upp (1r diseño) </p> <p> - Documentación > crear sprint backlog y wiki </p> <p> - DevOps > crear bloque de cursos | <p> **REVIEW** </p> <p> - Definicion objeto proyecto: product-goal </p> <p> - Definir roles </p> <p> - Crear user-stories </p> <p> - Definir Nombre/Marca (ideas 1a parte)</p> <p> - Mock up </p> <p> - Documnetar :  Sprint Backlog </p> <p> - API REST fake cursos</p>|
+|  | 5 | 24/11/2023 | <p> - Marketing > marca/brand, precio </p> <p> - Product Owner > Mockup (1r diseño) </p> <p> - Documentación > crear sprint backlog y wiki </p> <p> - DevOps > crear bloque de cursos | <p> **REVIEW** </p> <p> - Definicion objeto proyecto: product-goal </p> <p> - Definir roles </p> <p> - Crear user-stories </p> <p> - Definir Nombre/Marca (ideas 1a parte)</p> <p> - Mockup </p> <p> - Documnetar :  Sprint Backlog 1 </p> <p> - API REST fake cursos</p>|
 
 ## ``Sprint#2``
 
 **Sprint-Goal**:
 
-- Cambio de nombre a Dilamica/Mockup
-- 
-- 
-- 
-- 
--
-- 
+- Logo definitivo
+- Cambio de nombre a Dilamica
+- Cambio de Mockup
+- Mockup registro/login
+- Mockup formulario
+- Colocación del Logo en Navbar
+- Formulario independiente para añadir item a cada galería
+- Links a las galerías en el navba
+- Creación de dos galerías independientes, una con películas y otra con cursos
+- Presentación mockup pagina principal
 
 
 
 | Sprint | Day | Date | Tasks |  Details Tasks |
 | -- | -- | -- | -- | -- |
-| #2 | 1 | 27/11/2023 | <p> - Marketing > definición e-mail (contenido), estrategia de ventas + logo definitivo </p> <p> - DevOps > Edit boton </p> <p> - Product Owner > Diseño edit </p> <p> - Actualizar backlog | - 
-|  | 2 | 28/11/2023 | - |
-|  | 3 | 29/11/2023 | - |
-|  | 4 | 30/11/2023 | - |
-|  | 5 | 01/12/2023 | - |
+| #2 | 1 | 27/11/2023 | <p> - Marketing > Rebranding (propuestas + logo definitivo) </p> <p> - DevOps > Colocación del logo en Navbar </p> <p> - Product Owner > Cambio de Mockup </p> <p> - Documentación > Actualizar backlog | <p> - Meeting > review del sprint 1 + planificación sprint 2 goals </p>  
+|  | 2 | 28/11/2023 | <p> - Ejecutar </p> | <p> - Definir nombre de Marca > Decidir 3 o 4 nombres para pesentar en la reunión de rebranding </p>
+|  | 3 | 29/11/2023 | <p> - Ejecutar </p> |
+|  | 4 | 30/11/2023 | <p> - Ejecutar </p>  |
+|  | 5 | 01/12/2023 | <p> - Review + Reflexion </p>  |
 
 ## ``Sprint#3``
 
