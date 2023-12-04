@@ -48,6 +48,10 @@ categories: [sprint, backlog]
 |  | 3 | 29/11/2023 | <p> - Ejecutar </p> | <p> - Logo definitivo </p> <p> - Renderizado de la llamada http getAllCourses en su componente CoursesList </p> <p> - Logo definitivo </p> <p> - Por cada iteración en la api courses ,se renderiza cada item en un componente CourseCard </p> 
 |  | 4 | 30/11/2023 | <p> - Ejecutar </p>  | <p> - Creación de dos galerías independientes, una con películas y otra con cursos </p> <p> - Cambio de Mockup </p>
 |  | 5 | 01/12/2023 | <p> - Review + Reflexion </p> | <p>- Logo definitivo </p> - Cambio de nombre a Dilamica
+
+
+## ``Sprint#3``
+
 - Cambio de Mockup
 - Mockup registro/login
 - Mockup formulario
@@ -56,9 +60,6 @@ categories: [sprint, backlog]
 - Links a las galerías en el navba
 - Creación de dos galerías independientes, una con películas y otra con cursos
 - Presentación mockup pagina principal
-
-## ``Sprint#3``
-
 
 | Sprint | Day | Date | Tasks |  Details Tasks |
 | -- | -- | -- | -- | -- |
