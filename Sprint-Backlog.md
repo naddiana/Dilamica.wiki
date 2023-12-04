@@ -31,13 +31,12 @@ categories: [sprint, backlog]
 - Logo definitivo
 - Cambio de nombre a Dilamica
 - Cambio de Mockup
-- Mockup registro/login
-- Mockup formulario
+- Mockup formularios registro/login
 - Colocación del Logo en Navbar
 - Formulario independiente para añadir item a cada galería
 - Links a las galerías en el navba
 - Creación de dos galerías independientes, una con películas y otra con cursos
-- Presentación mockup pagina principal
+- Presentación mockup pagina principal/Wellcome
 
 
 
@@ -47,19 +46,19 @@ categories: [sprint, backlog]
 |  | 2 | 28/11/2023 | <p> - Ejecutar </p> | <p> - Definir nombre de Marca > Decidir 3 o 4 nombres para pesentar en la reunión de rebranding </p>  
 |  | 3 | 29/11/2023 | <p> - Ejecutar </p> | <p> - Logo definitivo </p> <p> - Renderizado de la llamada http getAllCourses en su componente CoursesList </p> <p> - Logo definitivo </p> <p> - Por cada iteración en la api courses ,se renderiza cada item en un componente CourseCard </p> 
 |  | 4 | 30/11/2023 | <p> - Ejecutar </p>  | <p> - Creación de dos galerías independientes, una con películas y otra con cursos </p> <p> - Cambio de Mockup </p>
-|  | 5 | 01/12/2023 | <p> - Review + Reflexion </p> | <p>- Logo definitivo </p> - Cambio de nombre a Dilamica
+|  | 5 | 01/12/2023 | <p> - Review + Reflexion </p> | <p>- Logo definitivo </p> <p>- Cambio de nombre a Dilamica </p> <p> - Cambio de Mockup </p> <p> - Mockup formularios registro/login </p> <p> -Presentación mockup pagina principal/Wellcome </p> <p> - Colocación del Logo en Navbar </p> <p> - Formulario independiente para añadir item a cada galería  </p> <p> - Links a las galerías en el navba </p> <p> Creación de dos galerías independientes, una con películas y otra con cursos - </p>
 
 
 ## ``Sprint#3``
 
-- Cambio de Mockup
-- Mockup registro/login
-- Mockup formulario
-- Colocación del Logo en Navbar
-- Formulario independiente para añadir item a cada galería
-- Links a las galerías en el navba
-- Creación de dos galerías independientes, una con películas y otra con cursos
-- Presentación mockup pagina principal
+- Presentar los e-mails maquetados 
+- Estrategia de ventas > campaña Navidad
+- Mockup panel 
+-` Colocación del Logo en Navbar`
+`- Formulario independiente para añadir item a cada galería`
+`- Links a las galerías en el navba`
+`- Creación de dos galerías independientes, una con películas y otra con cursos`
+`- Presentación mockup pagina principal`
 
 | Sprint | Day | Date | Tasks |  Details Tasks |
 | -- | -- | -- | -- | -- |
