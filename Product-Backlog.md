@@ -7,9 +7,13 @@ Dilamica Product Backlog
 ## November 2023
 
 | Sprint | Day | Date | Tasks | 
+
 | -- | -- | -- | -- | -- |
+
 | #1 | 1 | 20/11/2023 | <p> - Definir objetivos, que queremos hacer </p> <p> - Roles of the project. Definir las tareas </p> <p> - Time management </p>|
+
 |    | 2 | 21/11/2023 | <p> - User Stories </p> <p> - User stories, tasks </p> <p> - Trello </p> |
+
 |    | 3 | 22/11/2023 | <p> -  User Stories </p> |
 |    | 4 | 23/11/2023 | <p> - Creación de una segunda Api, con los cursos de formación </p> <p> -Colocación del Logo en Navbar </p>|  
 |    | 5 | 24/11/2023 | <p>- Definicion objeto proyecto: product-goal </p> <p> - Definir roles </p> <p> - Crear user-stories </p> <p> - Definir Nombre/Marca (ideas 1a parte) </p> <p> - Mockup </p> <p> - Documentar : Sprint Backlog 1 </p> <p> - API REST fake cursos | 
