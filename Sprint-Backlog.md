@@ -54,19 +54,19 @@ categories: [sprint, backlog]
 - Presentar los e-mails maquetados 
 - Estrategia de ventas > campaña Navidad
 - Mockup panel 
--` Colocación del Logo en Navbar`
-`- Formulario independiente para añadir item a cada galería`
-`- Links a las galerías en el navba`
-`- Creación de dos galerías independientes, una con películas y otra con cursos`
-`- Presentación mockup pagina principal`
+- Creación de formularios "edit"
+- Cambiar iconis y fuente de la página
+- Formulario independiente para añadir item a cada galeria 
+- Feature "edit" para cursos y pelis
+- Diagramma UML > borrador
 
 | Sprint | Day | Date | Tasks |  Details Tasks |
 | -- | -- | -- | -- | -- |
-| #3 | 1 | 04/12/2023 | <p> - Marketing > presentar los e-mails maquetados, campaña Black Friday </p> <p> - PO > login/user + Search (admin/user) </p> <p> - DevOps > Search </p> <p>  - Actualizar backlog + Diagramma UML|
-|  | 2 | 05/12/2023 | - |
-|  | 3 | 06/12/2023 | - |
-|  | 4 | 07/12/2023 | - |
-|  | 5 | 08/12/2023 | - |
+| #3 | 1 | 04/12/2023 | <p> - Meeting > review del sprint 1 + planificación sprint 3 goals </p>| 
+|  | 2 | 05/12/2023 | <p> - Ejecutar </p> |
+|  | 3 | 06/12/2023 | <p> - Ejecutar </p> |
+|  | 4 | 07/12/2023 | <p> - Ejecutar </p> |
+|  | 5 | 08/12/2023 | <p> - Review + Reflexion </p> |
 
 ## ``Sprint#4``
 
