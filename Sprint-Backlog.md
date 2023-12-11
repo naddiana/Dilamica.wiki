@@ -51,6 +51,8 @@ categories: [sprint, backlog]
 
 ## ``Sprint#3``
 
+**Sprint-Goal**:
+
 - Presentar los e-mails maquetados 
 - Estrategia de ventas > campaña Navidad
 - Mockup panel 
@@ -62,7 +64,7 @@ categories: [sprint, backlog]
 
 | Sprint | Day | Date | Tasks |  Details Tasks |
 | -- | -- | -- | -- | -- |
-| #3 | 1 | 04/12/2023 | <p> - Meeting > review del sprint 1 + planificación sprint 3 goals </p>| 
+| #3 | 1 | 04/12/2023 | <p> - Meeting > review del sprint 2 + planificación sprint 3 goals </p>| 
 |  | 2 | 05/12/2023 | <p> - Ejecutar </p> |
 |  | 3 | 06/12/2023 | <p> - Ejecutar </p> |
 |  | 4 | 07/12/2023 | <p> - Ejecutar </p> |
@@ -70,14 +72,25 @@ categories: [sprint, backlog]
 
 ## ``Sprint#4``
 
+**Sprint-Goal**:
+
+`- Presentar los e-mails maquetados `
+`- Estrategia de ventas > campaña Navidad`
+`- Mockup panel `
+`- Creación de formularios "edit"`
+`- Cambiar iconis y fuente de la página`
+`- Formulario independiente para añadir item a cada galeria `
+`- Feature "edit" para cursos y pelis`
+`- Diagramma UML > borrador`
+
 
 | Sprint | Day | Date | Tasks |  Details Tasks |
 | -- | -- | -- | -- | -- |
-| #4 | 1 | 11/12/2023 | <p> - Marketing > e-mail Black Friday, captación lead </p> <p> - PO > Customer Research (Cómo podmos mejorar?) </p> <p>  - DevOps > actualizar imagen corporativa/último retoque </p> <p>  - Actualizar backlog + manual de usuario|
-|  | 2 | 12/12/2023 | - |
-|  | 3 | 13/12/2023 | - |
-|  | 4 | 14/12/2023 | - |
-|  | 5 | 15/12/2023 | - |
+| #4 | 1 | 11/12/2023 | <p> - Meeting > review del sprint 3 + planificación sprint 4 goals </p>||
+|  | 2 | 12/12/2023 | <p> - Ejecutar </p> |
+|  | 3 | 13/12/2023 | <p> - Ejecutar </p>|
+|  | 4 | 14/12/2023 | <p> - Ejecutar </p> |
+|  | 5 | 15/12/2023 | <p> - Review + Reflexion </p> |
 
 ## ``Sprint#5``
 
