@@ -1,12 +1,12 @@
 Aquí dejaremos la versión final como ha quedado el producto final 
 ---
-title: "Oléfix Product Backlog"
+Dilamica Product Backlog
 
 ---
 
 ## November 2023
 
-| Sprint | Day | Date | Tasks |  Details Tasks |
+| Sprint | Day | Date | Tasks | 
 | -- | -- | -- | -- | -- |
 | #1 | 1 | 20/11/2023 | - | - |
 |  | 2 | 21/11/2023 | - | -  |
