@@ -73,7 +73,14 @@ categories: [sprint, backlog]
 ## ``Sprint#4``
 
 **Sprint-Goal**:
-
+Presentar los e-mails maquetados
+ Estrategia de ventas > campaña Navidad
+Mockup panel
+ Creación de formularios "edit"
+ Cambiar iconis y fuente de la página
+Formulario independiente para añadir item a cada galeria
+ Feature "edit" para cursos y pelis
+ Diagramma UML > borrador
 
 
 
